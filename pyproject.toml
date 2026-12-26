@@ -1,0 +1,22 @@
+[project]
+name = "cinescope-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sunny", email = "vishwakarmasunnny981@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-core>=1.9.6",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
+]
+
+[project.scripts]
+cinescope-ai = "cinescope_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
